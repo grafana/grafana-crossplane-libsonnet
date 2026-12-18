@@ -1,6 +1,9 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>grafana/grafana-renovate-config//presets/base"],
+  "major": { "labels": ["update-major"] },
+  "minor": { "labels": ["update-minor"] },
+  "patch": { "labels": ["update-patch"] },
   "jsonnet-bundler": {
     "enabled": true,
     "managerFilePatterns": [
@@ -11,6 +14,12 @@
     {
       "matchManagers": ["jsonnet-bundler"],
       "groupName": "jsonnet deps"
+    },
+    {
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true,
+      "automergeType": "pr",
+      "automergeStrategy": "squash"
     }
   ]
 }
