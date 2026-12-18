@@ -30,7 +30,7 @@ jobs:
         uses: crossplane-contrib/setup-crossplane-action@98ad41f49e3de6a92151af4986d247a8168a68f4 # v0.2.0
 
       - name: Log in to the GitHub Container registry
-        uses: docker/login-action@b45d80f862d83dbcd57f89517bcf500b2ab88fb2 # v4.0.0
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
