@@ -18,7 +18,7 @@ jobs:
         uses: crossplane-contrib/setup-crossplane-action@98ad41f49e3de6a92151af4986d247a8168a68f4 # v0.2.0
 
       - name: setup go-jsonnet
-        uses: zendesk/setup-jsonnet@76fef91403b40b20e4344a88f6c06a85be4f97d4 # v17
+        uses: zendesk/setup-jsonnet@e1e60a488b9bc9d06e0949ae305f088c03970600 # v19
         with:
           version: v0.20.0
 
